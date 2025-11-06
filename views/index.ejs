@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SAML POC</title>
+</head>
+<body>
+  <h1>SAML POC</h1>
+  <% if (user) { %>
+    <p>Welcome, <%= user.nameID %>!</p>
+    <a href="/profile">Profile</a>
+    <a href="/logout">Logout</a>
+  <% } else { %>
+    <a href="/login">Login with SAML</a>
+  <% } %>
+</body>
+</html>
